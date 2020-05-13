@@ -3,7 +3,7 @@ Welcome to the hello-world wiki!
 # Header One
 ## Header Two
 
-Maybe I'd like to link something here.[Click Here](Other Wiki Page)
+Maybe I'd like to link something here.[Click Here](www.otherwiki.com)
 
 Maybe I'd like to show an image. ![Airplane Movie](http://google.com/search?tbm=isch&q=Airplane!)
 
