@@ -1,0 +1,1 @@
+This is another wiki page linked to the first.
