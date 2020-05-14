@@ -5,7 +5,7 @@ Welcome to the hello-world wiki!
 
 Maybe I'd like to link something here.[Click Here](www.otherwiki.com)
 
-Maybe I'd like to show an image. ![Airplane Movie](http://google.com/search?tbm=isch&q=Airplane!)
+Maybe I'd like to show an image. ![Airplane Movie](https://images.app.goo.gl/aoRYcCcXkHE1yFWY6)
 
 Code entered here -> `Code entered here`
 * ordered list
